@@ -1,224 +1,694 @@
 <div align="center">
 
-<!-- 1. Animated Header Section -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=8a2be2&height=200&section=header&text=T%20S%20Raghul&fontSize=50&fontAlignY=35&desc=Software%20Engineer%20%7C%20AI%20%26%20Full%20Stack%20Developer&descAlignY=55&descSize=20&animation=fadeIn" width="100%" alt="Header Banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:4F46E5,50:7C3AED,100:9333EA&text=T.%20S.%20Raghul&fontColor=ffffff&fontSize=55&fontAlignY=38&animation=fadeIn&desc=Software%20Engineer%20%7C%20AI%20Engineer%20%7C%20Full%20Stack%20Developer&descAlignY=60"/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=8A2BE2&center=true&vCenter=true&width=600&lines=Software+Engineer;AI+%2F+ML+Enthusiast;Full+Stack+Product+Developer;Building+Scalable+Solutions" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=28&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=900&lines=Computer+Science+Engineering+Student;AI+%26+Machine+Learning+Engineer;Full+Stack+Developer;Open+Source+Contributor;Building+Scalable+Software+Solutions"/>
+
+<br>
+
+![](https://img.shields.io/badge/SRM%20Valliammai%20Engineering%20College-4F46E5?style=for-the-badge)
+![](https://img.shields.io/badge/B.E.%20Computer%20Science-7C3AED?style=for-the-badge)
+![](https://img.shields.io/badge/GPA-8.02-9333EA?style=for-the-badge)
+
+<br>
+
+![](https://img.shields.io/badge/Location-Chennai,%20India-blueviolet?style=for-the-badge)
+
+<a href="https://portfolio-xi-rouge-20.vercel.app/#home">
+<img src="https://img.shields.io/badge/Portfolio-Visit-6D28D9?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
-<br/>
+<a href="https://linkedin.com/in/raghulsridaran">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
 
-![Education](https://img.shields.io/badge/B.E_CSE_|_SRM_Valliammai-4B0082?style=for-the-badge&logo=probot&logoColor=white)[cite: 1]
-![Location](https://img.shields.io/badge/Chennai,_Tamil_Nadu-4B0082?style=for-the-badge&logo=googlemaps&logoColor=white)[cite: 1]
-![GPA](https://img.shields.io/badge/GPA_|_8.02-4B0082?style=for-the-badge&logo=googlescholar&logoColor=white)[cite: 1]
+<a href="mailto:raghulsridaran1804@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail"/>
+</a>
 
-<br/>
+<a href="https://github.com/raghul1801">
+<img src="https://img.shields.io/badge/GitHub-raghul1801-181717?style=for-the-badge&logo=github"/>
+</a>
 
-<a href="https://linkedin.com/in/raghulsridaran"><img src="https://img.shields.io/badge/LinkedIn-4B0082?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>[cite: 1]
-<a href="mailto:raghulsridaran1804@gmail.com"><img src="https://img.shields.io/badge/Email-4B0082?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>[cite: 1]
-<a href="https://github.com/raghulsridaran"><img src="https://img.shields.io/badge/GitHub-4B0082?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="#"><img src="https://img.shields.io/badge/Portfolio-4B0082?style=for-the-badge&logo=dev.to&logoColor=white" alt="Portfolio" /></a>
+<br>
 
-<br/>
+![](https://komarev.com/ghpvc/?username=raghul1801&style=for-the-badge&color=7C3AED)
 
-![](https://komarev.com/ghpvc/?username=raghulsridaran&color=8a2be2&style=flat-square&label=PROFILE+VIEWS)
-![](https://img.shields.io/github/followers/raghulsridaran?color=8a2be2&style=flat-square&logo=github&label=FOLLOWERS)
-![](https://img.shields.io/github/stars/raghulsridaran?color=8a2be2&style=flat-square&logo=github&label=STARS)
+![](https://img.shields.io/github/followers/raghul1801?style=for-the-badge&color=6D28D9)
+
+![](https://img.shields.io/github/stars/raghul1801?affiliations=OWNER&style=for-the-badge&color=8B5CF6)
 
 </div>
 
 ---
 
-<!-- 2. About Section -->
-## 🚀 About Me
+# About Me
 
-I am a highly motivated Software Engineer focused on building robust, scalable applications at the intersection of Full Stack Development and Artificial Intelligence. With a strong product engineering mindset, I am passionate about developing systems that solve real-world problems.
+I'm **T. S. Raghul**, a Computer Science Engineering student passionate about building scalable software, intelligent AI systems, and modern full-stack applications.
 
-*   **Engineering Focus:** Specializing in complex system architectures, cloud/DevOps deployments, and deep learning integrations.[cite: 1]
-*   **AI/ML Expertise:** Experienced in Explainable AI (XAI) using architectures like ResNet50, along with interpretability tools such as LIME and Grad-CAM.[cite: 1]
-*   **Full Stack Development:** Proficient in designing responsive frontends and resilient backends using React.js, Django, and SQLite.[cite: 1]
-*   **Education:** B.E in Computer Science Engineering (2023–2027) at SRM Valliammai Engineering College, maintaining an 8.02 GPA.[cite: 1]
-*   **Open To:** Software Engineering roles, AI/ML Engineering positions, and high-impact Full Stack opportunities.
+My interests span across **Artificial Intelligence, Machine Learning, Full Stack Development, Cloud Computing, DevOps, and Software Engineering**. I enjoy transforming complex problems into elegant, production-ready solutions with a strong emphasis on clean architecture, performance optimization, and user experience.
+
+My engineering philosophy centers around creating reliable, maintainable, and impactful software that combines technical excellence with real-world usability.
+
+## Open To
+
+- Software Engineering Internships
+- AI / Machine Learning Projects
+- Full Stack Development
+- Open Source Collaboration
+- Research & Innovation
+- Product Engineering
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,25:4F46E5,50:6D28D9,75:7C3AED,100:9333EA&height=300&section=header&text=T.%20S.%20Raghul&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20|%20AI%20Engineer%20|%20Full%20Stack%20Developer&descAlignY=60&descSize=18"/>
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=28&duration=3500&pause=1000&color=8B5CF6&center=true&vCenter=true&width=950&lines=Computer+Science+Engineering+Student;Software+Engineer;AI+%26+Machine+Learning+Developer;Full+Stack+Developer;Building+Scalable+Applications;Always+Learning+New+Technologies"/>
+
+<br>
+
+<img src="https://img.shields.io/badge/SRM%20Valliammai%20Engineering%20College-4F46E5?style=for-the-badge&logo=google-scholar&logoColor=white"/>
+<img src="https://img.shields.io/badge/B.E.%20Computer%20Science-6D28D9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/GPA-8.02-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Class%20of-2027-9333EA?style=for-the-badge"/>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/📍%20Chennai,%20India-4F46E5?style=for-the-badge"/>
+
+<a href="https://portfolio-xi-rouge-20.vercel.app/#home">
+<img src="https://img.shields.io/badge/Portfolio-Visit-6D28D9?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+<a href="https://linkedin.com/in/raghulsridaran">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="mailto:raghulsridaran1804@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/raghul1801">
+<img src="https://img.shields.io/badge/GitHub-raghul1801-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<br><br>
+
+<img src="https://komarev.com/ghpvc/?username=raghul1801&style=for-the-badge&color=7C3AED"/>
+
+<img src="https://img.shields.io/github/followers/raghul1801?style=for-the-badge&logo=github&color=6D28D9"/>
+
+<img src="https://img.shields.io/github/stars/raghul1801?affiliations=OWNER&style=for-the-badge&logo=github&color=9333EA"/>
+
+</div>
 
 ---
 
-<!-- 3. Tech Stack Section -->
-## 💻 Tech Stack
+# About Me
 
-### Languages
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,html,css&theme=dark" /></a>[cite: 1]
+I'm **T. S. Raghul**, a Computer Science Engineering student passionate about designing intelligent software systems that solve real-world problems through **Artificial Intelligence**, **Machine Learning**, **Cloud Technologies**, and **Modern Full Stack Development**.
 
-### Frontend & Design
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,tailwind,figma,pr,ae&theme=dark" /></a>[cite: 1]
+My journey revolves around building scalable applications with a strong engineering mindset—prioritizing clean architecture, maintainability, security, and performance. I enjoy working across the complete software development lifecycle, from designing user experiences to deploying production-ready applications.
 
-### Backend & Databases
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=django,sqlite&theme=dark" /></a>[cite: 1]
+Currently, I focus on developing AI-powered products, full-stack web applications, and cloud-integrated solutions while continuously strengthening my foundations in software engineering and system design.
 
-### Cloud, DevOps & Tooling
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=linux,eclipse&theme=dark" /></a>[cite: 1]
-*(Includes TrueNAS, RAID Configurations, System Hardware Integration)*[cite: 1]
+<br>
+
+### Engineering Interests
+
+- Artificial Intelligence & Machine Learning
+- Explainable AI (XAI)
+- Deep Learning & Computer Vision
+- Full Stack Development
+- Backend Engineering
+- Cloud Computing
+- DevOps & Automation
+- Software Architecture
+- System Design
+- Open Source Development
+
+<br>
+
+### What I'm Currently Doing
+
+- Building production-ready Full Stack applications
+- Exploring scalable backend architectures
+- Learning advanced AI & Deep Learning
+- Improving Data Structures & Algorithms
+- Contributing to Open Source
+- Expanding Cloud & DevOps knowledge
+
+<br>
+
+### Open To
+
+- Software Engineering Internships
+- AI / ML Engineering Roles
+- Full Stack Development
+- Open Source Collaboration
+- Research Projects
+- Product Engineering
+- Freelance Development
+- Technical Communities
+
+---
+# Tech Stack
+
+<div align="center">
+
+## Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,cpp,c,javascript,html,css,sql" />
+</p>
+
+## Frontend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap,vite,figma" />
+</p>
+
+## Backend & Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=django,nodejs,express,sqlite,mysql" />
+</p>
+
+## AI / Machine Learning
+
+<p>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" />
+</p>
+
+## Cloud • DevOps • Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=linux,git,github,docker,vercel,postman,vscode,eclipse" />
+</p>
+
+## Design & Multimedia
+
+<p>
+<img src="https://skillicons.dev/icons?i=figma,ps,pr,ae" />
+</p>
+
+</div>
 
 ---
 
-<!-- 4. AI / ML Expertise Section -->
-## 🧠 AI & Machine Learning Expertise
+# AI / Machine Learning Expertise
 
 | Domain | Proficiency | Details |
-| :--- | :--- | :--- |
-| **Deep Learning** | `PyTorch`, `ResNet50` | Built complex image classification pipelines for histopathology images.[cite: 1] |
-| **Explainable AI (XAI)** | `LIME`, `Grad-CAM` | Implemented interpretability tools to provide visual explanations for AI predictions.[cite: 1] |
-| **Computer Vision** | `OpenCV`, `Medical AI` | Classified NSCLC images into Adenocarcinoma, Squamous Cell Carcinoma, and Benign categories.[cite: 1] |
-| **NLP / Sentiment Analysis** | `Custom Heuristics` | Integrated AI-based summarization and detected 10+ distinct emotions in journaling platforms.[cite: 1] |
+|:-------|:-----------:|---------|
+| Machine Learning | ⭐⭐⭐⭐☆ | Supervised & Unsupervised Learning |
+| Deep Learning | ⭐⭐⭐⭐☆ | CNNs, Transfer Learning, Image Classification |
+| Computer Vision | ⭐⭐⭐⭐☆ | OpenCV, Histopathology Image Analysis |
+| Explainable AI (XAI) | ⭐⭐⭐⭐⭐ | Grad-CAM, LIME, Model Interpretability |
+| Data Processing | ⭐⭐⭐⭐☆ | Image Preprocessing, Feature Engineering |
+| Neural Networks | ⭐⭐⭐⭐☆ | PyTorch, ResNet50, Model Optimization |
+| Backend AI Integration | ⭐⭐⭐⭐☆ | Django + AI APIs + REST Integration |
+| Research & Experimentation | ⭐⭐⭐⭐☆ | AI Model Evaluation & Performance Analysis |
 
 ---
 
-<!-- 5. Featured Projects Section -->
-## 🏗️ Featured Projects
+## Engineering Expertise
 
-<details>
-<summary><b>🧬 Lung Cancer Classification using Explainable AI (XAI)</b></summary>
-<br/>
-Developed a highly interpretable deep learning model to classify NSCLC histopathology images, offering critical insights into AI decision-making for medical diagnostics.[cite: 1]
-
-| Stack | Scale | Performance | Security | Impact | Repository |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| Python, PyTorch, OpenCV[cite: 1] | Enterprise | Optimized CNN | Model Integrity | Medical Diagnostics | [Source Code](#) |
-
-*Professional Explanation:* Utilized ResNet50 for accurate multi-class image classification. Integrated state-of-the-art XAI techniques (LIME, Grad-CAM) to generate heatmap visualizations, ensuring transparency in AI predictions for healthcare applications.[cite: 1]
-</details>
-
-<details>
-<summary><b>🧠 Thought Capsule with AI Integration</b></summary>
-<br/>
-Engineered a comprehensive digital journaling platform capable of analyzing human sentiment and emotional patterns.[cite: 1]
-
-| Stack | Scale | Performance | Security | Impact | Repository |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| Django, SQLite, JS, HTML/CSS[cite: 1] | User-Level | Sub-second | Data Isolation | Mental Wellness | [Source Code](#) |
-
-*Professional Explanation:* Designed the backend architecture to handle textual analysis for over 10 different emotions. The platform features integrated AI-driven content summarization and sentiment detection algorithms.[cite: 1]
-</details>
-
-<details>
-<summary><b>🍳 Simplicook</b></summary>
-<br/>
-Built a scalable recipe management system engineered for complex nutritional filtering and high-speed data retrieval.[cite: 1]
-
-| Stack | Scale | Performance | Security | Impact | Repository |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| React.js, Tailwind, Django REST[cite: 1] | Production | High-speed API | Auth Protected | UX Optimization | [Source Code](#) |
-
-*Professional Explanation:* Developed a robust application handling 30+ dynamic recipes enriched with nutritional data, serving sizes, and prep times. Implemented a multi-criteria filtering engine supporting 4+ simultaneous constraints, drastically improving search relevance.[cite: 1]
-</details>
+| Area | Technologies |
+|------|--------------|
+| Full Stack Development | React, Django, REST API, Tailwind CSS |
+| Backend Engineering | Django, SQLite, MySQL |
+| Frontend Engineering | React.js, HTML5, CSS3, JavaScript |
+| Artificial Intelligence | PyTorch, OpenCV, LIME, Grad-CAM |
+| UI / UX Design | Figma, Responsive Design |
+| DevOps | Linux, Git, GitHub, Docker (Learning) |
+| Cloud | Vercel, TrueNAS, Basic Cloud Deployment |
+| Database Design | SQLite, MySQL |
+| System Administration | BIOS Configuration, Hardware Integration, NAS Deployment |
+| Version Control | Git, GitHub |
 
 ---
 
-<!-- 6. Experience Section -->
-## 💼 Professional Experience
+<div align="center">
 
-**System Hardware Architecture & Integration** | *GlencyDocmra Consultants Pvt. Ltd (Chennai, TN)*[cite: 1]
-*April 2025*[cite: 1]
-* Engineered and optimized custom workstation PCs specifically for demanding architectural workflows.[cite: 1]
-* Led hardware assembly, OS provisioning, performance tuning, and essential driver integrations for peak computational efficiency.[cite: 1]
-* **Tags:** `Hardware Architecture` `System Administration` `OS Configuration`[cite: 1]
+### Engineering Philosophy
 
-**DevOps/Cloud Engineering** | *GlencyDocmra Consultants Pvt. Ltd (Chennai, TN)*[cite: 1]
-*June 2025*[cite: 1]
-* Configured and deployed a highly secure TrueNAS-based NAS server.[cite: 1]
-* Implemented RAID setups, granular user permission controls, and remote access protocols for secure and centralized enterprise file storage.[cite: 1]
-* **Tags:** `TrueNAS` `RAID` `Cloud Storage` `Networking`[cite: 1]
+> **"Write clean code, build scalable systems, leverage AI intelligently, and create software that delivers measurable real-world impact."**
+
+</div>
+
+---
+# Featured Projects
+
+<details open>
+<summary>
+
+## 🧠 Lung Cancer Classification using Explainable AI (XAI)
+
+</summary>
+
+### Overview
+
+An AI-powered medical imaging solution developed to classify **Non-Small Cell Lung Cancer (NSCLC)** histopathology images into **Adenocarcinoma**, **Squamous Cell Carcinoma**, and **Benign** categories while providing visual explanations using Explainable AI techniques.
+
+| Category | Details |
+|-----------|---------|
+| **Tech Stack** | Python • PyTorch • ResNet50 • OpenCV • Grad-CAM • LIME |
+| **Architecture** | Deep Learning • Transfer Learning |
+| **Performance** | High-accuracy image classification with interpretable predictions |
+| **Security** | Local inference pipeline with controlled dataset processing |
+| **Impact** | Enhances transparency and trust in AI-assisted medical diagnosis |
+| **Repository** | *Coming Soon* |
+
+### Key Features
+
+- Deep learning based cancer classification
+- Transfer learning using ResNet50
+- Explainable AI integration
+- Grad-CAM visualization
+- LIME feature interpretation
+- Image preprocessing pipeline
+- Model evaluation metrics
+- Medical AI research implementation
 
 ---
 
-<!-- 7. Achievements Section -->
-## 🏆 Achievements
+</details>
+
+<details>
+<summary>
+
+## 💭 Thought Capsule with AI Integration
+
+</summary>
+
+### Overview
+
+A modern AI-powered journaling platform that enables users to record daily thoughts while automatically detecting emotions, generating summaries, and providing intelligent insights through Natural Language Processing.
+
+| Category | Details |
+|-----------|---------|
+| **Tech Stack** | Django • SQLite • HTML • CSS • JavaScript |
+| **Architecture** | Full Stack Web Application |
+| **Scale** | Multi-user journal management |
+| **Performance** | Real-time emotion detection & AI summarization |
+| **Security** | Authentication & secure user data management |
+| **Impact** | Promotes self-reflection using AI-generated insights |
+| **Repository** | *Coming Soon* |
+
+### Key Features
+
+- AI-powered journal summaries
+- Emotion detection
+- Mood analysis
+- Secure authentication
+- Responsive dashboard
+- Daily writing history
+- Clean UI
+- Search functionality
+
+---
+
+</details>
+
+<details>
+<summary>
+
+## 🍽️ SimpliCook
+
+</summary>
+
+### Overview
+
+A full-stack recipe management platform designed to simplify recipe discovery through advanced filtering, nutritional insights, preparation tracking, and an intuitive modern interface.
+
+| Category | Details |
+|-----------|---------|
+| **Tech Stack** | React.js • Tailwind CSS • Django REST Framework • SQLite |
+| **Architecture** | REST API + SPA |
+| **Scale** | Recipe database with intelligent filtering |
+| **Performance** | Fast client-side filtering and optimized API calls |
+| **Security** | Backend validation & REST architecture |
+| **Impact** | Makes healthy recipe discovery efficient |
+| **Repository** | *Coming Soon* |
+
+### Key Features
+
+- Responsive UI
+- Advanced filtering
+- Nutritional information
+- Cooking instructions
+- Preparation time estimation
+- Serving calculator
+- REST API backend
+- Mobile-friendly interface
+
+---
+
+</details>
+
+<details>
+<summary>
+
+## 🏢 Office Management System (OMS)
+
+</summary>
+
+### Overview
+
+A desktop-based office productivity system built for employee attendance, project tracking, permissions, reporting, and centralized administration.
+
+| Category | Details |
+|-----------|---------|
+| **Tech Stack** | Python • Flask • SQLite • HTML • CSS • JavaScript |
+| **Architecture** | Client-Server Desktop Solution |
+| **Scale** | Multi-user employee management |
+| **Performance** | Automated attendance tracking |
+| **Security** | Role-based authentication & admin controls |
+| **Impact** | Streamlines office operations and workforce management |
+| **Repository** | *Private* |
+
+### Key Features
+
+- Employee login
+- Attendance monitoring
+- Project allocation
+- Admin dashboard
+- PDF report export
+- Leave & permission tracking
+- Idle logout
+- Centralized database
+
+---
+
+</details>
+
+<details>
+<summary>
+
+## 🌐 Personal Portfolio Website
+
+</summary>
+
+### Overview
+
+A premium developer portfolio showcasing projects, technical skills, achievements, certifications, and contact information with a modern responsive design.
+
+| Category | Details |
+|-----------|---------|
+| **Tech Stack** | React • Tailwind CSS • Vercel |
+| **Architecture** | Single Page Application |
+| **Performance** | Fully responsive & optimized |
+| **Security** | HTTPS deployment |
+| **Impact** | Professional online developer presence |
+| **Live Demo** | https://portfolio-xi-rouge-20.vercel.app/#home |
+
+### Key Features
+
+- Modern UI/UX
+- Responsive design
+- Animated sections
+- Project showcase
+- Skills overview
+- Resume integration
+- Contact section
+- Optimized deployment
+
+---
+
+</details>
+
+---
+# Experience
+
+## System Hardware Architecture & Integration
+
+### **GlencyDocmra Consultants Pvt. Ltd.**
+**April 2025**
+
+Designed and assembled a high-performance workstation tailored for architectural and engineering workloads. Optimized hardware compatibility, BIOS configuration, operating system installation, driver deployment, and overall system performance to ensure maximum reliability.
+
+**Key Responsibilities**
+
+- Built a custom high-performance workstation
+- Installed Windows and essential drivers
+- Performed BIOS configuration and optimization
+- Conducted hardware compatibility testing
+- Benchmarked system performance
+- Troubleshot hardware-related issues
+- Delivered a production-ready workstation
+
+**Skills**
+
+`Hardware Assembly` `BIOS Configuration` `Windows` `Performance Optimization` `System Troubleshooting`
+
+---
+
+## DevOps / Cloud Engineering
+
+### **GlencyDocmra Consultants Pvt. Ltd.**
+**June 2025**
+
+Configured and deployed a centralized **TrueNAS** storage server with RAID configuration, user access management, shared storage, and remote accessibility to provide secure and scalable file management.
+
+**Key Responsibilities**
+
+- Installed and configured TrueNAS
+- RAID storage deployment
+- User & permission management
+- SMB shared folders
+- Remote access configuration
+- Backup planning
+- Storage optimization
+
+**Skills**
+
+`TrueNAS` `Linux` `Networking` `Storage Management` `System Administration`
+
+---
+
+# Achievements
 
 <div align="center">
 
 | Recognition | Details |
-| :--- | :--- |
-| **🥇 Firmware Frenzy Winner**[cite: 1] | Secured 1st place at INTECHO’25, a national-level symposium hosted by MIT Campus, Anna University (March 2025).[cite: 1] |
-| **🥇 Figma Fest Winner**[cite: 1] | Won 1st prize in the UI/UX design event by the Dept of AI & DS, SRM Valliammai Engineering College (Feb 2025).[cite: 1] |
-| **🥇 DEFUSION Winner**[cite: 1] | Achieved 1st place in the VECODERS Club tech challenge by the IT Dept, SRM Valliammai Engineering College (Feb 2025).[cite: 1] |
+|--------------|---------|
+| 🥇 **Firmware Frenzy Winner** | Secured **1st Place** at **INTECHO'25**, MIT Campus, Anna University |
+| 🥇 **Figma Fest Winner** | Won **1st Prize** in the UI/UX Design Competition conducted by the Department of AI & DS |
+| 🥇 **DEFUSION Winner** | Achieved **1st Place** in the DEFUSION Technical Challenge organized by the Department of Information Technology |
+| 🚀 **AI Projects** | Developed Explainable AI solutions for medical image classification |
+| 💻 **Full Stack Development** | Built multiple production-ready web applications using Django & React |
+| ☁️ **Cloud Infrastructure** | Successfully deployed enterprise NAS infrastructure using TrueNAS |
 
 </div>
 
 ---
 
-<!-- 8. Certifications Section -->
-## 📜 Certifications
+# Certifications
 
-**Algorithms & Programming**
-![Python](https://img.shields.io/badge/Python_|_GUVI-4B0082?style=for-the-badge&logo=python)[cite: 1]
-![HackerRank](https://img.shields.io/badge/Problem_Solving_|_HackerRank-4B0082?style=for-the-badge&logo=hackerrank)[cite: 1]
-![GeeksForGeeks](https://img.shields.io/badge/160_Days_DSA_|_GFG-4B0082?style=for-the-badge&logo=geeksforgeeks)[cite: 1]
+## AWS
 
-**Engineering & Design**
-![Vecoders](https://img.shields.io/badge/Front--End_Forensics_|_VEC-4B0082?style=for-the-badge&logo=html5)[cite: 1]
-![CADD](https://img.shields.io/badge/SOLIDWORKS_|_CADD_Centre-4B0082?style=for-the-badge&logo=dassaultsystemes)[cite: 1]
+<p>
+
+<img src="https://img.shields.io/badge/AWS-Learning-232F3E?style=for-the-badge&logo=amazonaws"/>
+
+</p>
 
 ---
 
-<!-- 9. Coding Profiles Section -->
-## 📈 Coding Profiles
+## Oracle
+
+<p>
+
+<img src="https://img.shields.io/badge/Oracle-Learning-F80000?style=for-the-badge&logo=oracle"/>
+
+</p>
+
+---
+
+## NPTEL
+
+<p>
+
+<img src="https://img.shields.io/badge/NPTEL-Continuous%20Learning-0A4D68?style=for-the-badge"/>
+
+</p>
+
+---
+
+## Cisco
+
+<p>
+
+<img src="https://img.shields.io/badge/Cisco-Learning-049FD9?style=for-the-badge&logo=cisco"/>
+
+</p>
+
+---
+
+## Professional Certifications
 
 <div align="center">
-  <a href="#"><img src="https://img.shields.io/badge/LeetCode-4B0082?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/HackerRank-4B0082?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" /></a>[cite: 1]
-  <a href="#"><img src="https://img.shields.io/badge/GeeksforGeeks-4B0082?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" /></a>[cite: 1]
-  <a href="#"><img src="https://img.shields.io/badge/CodeChef-4B0082?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /></a>
+
+| Certification | Provider |
+|---------------|----------|
+| Python Programming | GUVI (HCL & Google) |
+| Problem Solving (Basic) | HackerRank |
+| 160 Days DSA Challenge | GeeksforGeeks |
+| Front-End Forensics | Vecoders Club |
+| CADD using SOLIDWORKS | CADD Centre |
+
 </div>
 
 ---
 
-<!-- 10. GitHub Analytics Section -->
-## 📊 GitHub Analytics
+# Coding Profiles
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=raghulsridaran&show_icons=true&hide_border=true&title_color=8a2be2&icon_color=8a2be2&text_color=ffffff&bg_color=0d1117" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=raghulsridaran&hide_border=true&stroke=0d1117&background=0d1117&ring=8a2be2&fire=8a2be2&currStreakNum=ffffff&currStreakLabel=8a2be2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff" alt="GitHub Streak" width="48%" />
+
+<a href="https://leetcode.com/">
+<img src="https://img.shields.io/badge/LeetCode-Problem%20Solver-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
+</a>
+
+<a href="https://www.geeksforgeeks.org/user/">
+<img src="https://img.shields.io/badge/GeeksforGeeks-DSA-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
+</a>
+
+<a href="https://www.hackerrank.com/">
+<img src="https://img.shields.io/badge/HackerRank-Problem%20Solving-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white"/>
+</a>
+
+<a href="https://www.codechef.com/">
+<img src="https://img.shields.io/badge/CodeChef-Competitive%20Programming-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
+</a>
+
 </div>
 
+---
+# GitHub Analytics
+
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=raghulsridaran&layout=compact&hide_border=true&title_color=8a2be2&text_color=ffffff&bg_color=0d1117" alt="Top Languages" width="60%" />
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=raghul1801&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&rank_icon=github"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raghul1801&layout=compact&theme=tokyonight&hide_border=true&border_radius=12"/>
+
+</div>
+
+<br>
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=raghul1801&theme=tokyonight&hide_border=true&border_radius=12"/>
+
 </div>
 
 ---
 
-<!-- 11. GitHub Trophies Section -->
-## 🏆 GitHub Trophies
+# GitHub Trophies
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=raghulsridaran&theme=dracula&no-frame=true&no-bg=true&margin-w=15" alt="GitHub Trophies" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=raghul1801&theme=tokyonight&column=4&margin-w=15&margin-h=15&no-frame=true&no-bg=true"/>
+
 </div>
 
 ---
 
-<!-- 12. Contribution Activity Section -->
-## 📉 Contribution Activity
+# Contribution Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=raghulsridaran&bg_color=0d1117&color=8a2be2&line=8a2be2&point=ffffff&hide_border=true" alt="Activity Graph" width="100%" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=raghul1801&theme=tokyo-night&hide_border=true&radius=16"/>
+
 </div>
 
 ---
 
-<!-- 13. Contribution Snake Section -->
-## 🐍 Contribution Snake
+# Contribution Snake
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/raghulsridaran/raghulsridaran/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation" width="100%" />
+
+> **After creating the repository, enable GitHub Actions and generate the snake animation using Platane's GitHub Action.**
+
+<img src="https://raw.githubusercontent.com/raghul1801/raghul1801/output/github-contribution-grid-snake-dark.svg"/>
+
 </div>
 
 ---
 
-<!-- 14. Current Focus Section -->
-## 🎯 Current Focus
+# Current Focus
 
 ```yaml
-Current_Status:
-  Learning: "Advanced MLOps, Distributed Systems, Microservices"
-  Building: "Scalable Full Stack Products & AI Interfaces"
-  Exploring: "High-Performance System Architectures"
-  Open_To: "Enterprise Software Engineering & ML Roles"
+name: T. S. Raghul
+
+currently:
+
+  learning:
+    - Advanced Data Structures & Algorithms
+    - System Design
+    - Deep Learning
+    - Cloud Computing
+    - Docker
+    - Kubernetes
+
+  building:
+    - AI Powered Applications
+    - Full Stack Web Applications
+    - Open Source Projects
+    - Intelligent Automation Tools
+
+  exploring:
+    - Large Language Models (LLMs)
+    - MLOps
+    - Agentic AI
+    - Scalable Backend Systems
+    - Distributed Computing
+
+  open_to:
+    - Software Engineering Internship
+    - AI / ML Internship
+    - Full Stack Developer Internship
+    - Open Source Collaboration
+    - Research Opportunities
+```
+
+---
+
+# Connect With Me
+
+<div align="center">
+
+<a href="mailto:raghulsridaran1804@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-raghulsridaran1804@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br><br>
+
+<a href="https://linkedin.com/in/raghulsridaran">
+<img src="https://img.shields.io/badge/LinkedIn-raghulsridaran-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<br><br>
+
+<a href="https://github.com/raghul1801">
+<img src="https://img.shields.io/badge/GitHub-raghul1801-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<br><br>
+
+<a href="https://portfolio-xi-rouge-20.vercel.app/#home">
+<img src="https://img.shields.io/badge/Portfolio-Visit%20Website-6D28D9?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### *"Engineering software that is intelligent, scalable, and built to create real-world impact."*
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,25:4F46E5,50:6D28D9,75:7C3AED,100:9333EA&height=120&section=footer"/>
+
+```
