@@ -103,13 +103,7 @@ My engineering philosophy centers around creating reliable, maintainable, and im
 
 ---
 
-# About Me
 
-I'm **T. S. Raghul**, a Computer Science Engineering student passionate about designing intelligent software systems that solve real-world problems through **Artificial Intelligence**, **Machine Learning**, **Cloud Technologies**, and **Modern Full Stack Development**.
-
-My journey revolves around building scalable applications with a strong engineering mindset—prioritizing clean architecture, maintainability, security, and performance. I enjoy working across the complete software development lifecycle, from designing user experiences to deploying production-ready applications.
-
-Currently, I focus on developing AI-powered products, full-stack web applications, and cloud-integrated solutions while continuously strengthening my foundations in software engineering and system design.
 
 <br>
 
